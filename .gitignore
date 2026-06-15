@@ -1,0 +1,10 @@
+# Temporários
+ss_export/
+save_ss.php
+
+# SQLite journal
+config/*.sqlite-journal
+
+# OS
+.DS_Store
+Thumbs.db
