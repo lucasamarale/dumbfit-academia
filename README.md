@@ -5,6 +5,49 @@ Grupo: Lucas Amaral Evangelista (22508120), João Victor de Sousa Pinto (2250707
 
 ---
 
+## Como rodar
+
+### macOS
+Dê duplo clique no arquivo `INICIAR_DUMBFIT.command`. O sistema abre automaticamente no navegador.
+
+### Windows
+1. Instale o [XAMPP](https://www.apachefriends.org) ou tenha o PHP disponível no terminal
+2. Abra o terminal (CMD ou PowerShell) dentro da pasta do projeto
+3. Rode:
+```bash
+php -S localhost:8080
+```
+4. Acesse `http://localhost:8080` no navegador
+
+### Linux
+```bash
+bash start.sh
+```
+Ou diretamente:
+```bash
+php -S localhost:8080
+```
+
+### Acesso
+```
+http://localhost:8080
+```
+- Usuário: `admin`
+- Senha: `admin123`
+
+> O banco de dados SQLite já vem pré-configurado e populado. Não é necessário instalar MySQL nem rodar scripts SQL.
+
+---
+
+## Instalação do FPDF (necessário para relatórios PDF)
+
+```bash
+php setup.php
+```
+Ou baixe manualmente em [fpdf.org](http://www.fpdf.org) e coloque `fpdf.php` na pasta `fpdf/`.
+
+---
+
 ## Tecnologias
 
 | Tecnologia | Versão | Uso |
@@ -16,37 +59,6 @@ Grupo: Lucas Amaral Evangelista (22508120), João Victor de Sousa Pinto (2250707
 | Bootstrap Icons | 1.11.3 | Ícones |
 | Chart.js | 4.4.0 | Gráficos |
 | Plus Jakarta Sans | - | Fonte |
-
----
-
-## Como rodar
-
-### Opção mais fácil (macOS)
-Dê duplo clique no arquivo `INICIAR_DUMBFIT.command`. O sistema abre automaticamente no navegador.
-
-### Via terminal
-```bash
-bash start.sh
-```
-
-### Acesso
-```
-http://localhost:8080
-```
-- Usuário: `admin`
-- Senha: `admin123`
-
----
-
-## Instalação manual (se necessário)
-
-### Instalar FPDF (necessário para relatórios PDF)
-```bash
-php setup.php
-```
-Ou baixe manualmente em [fpdf.org](http://www.fpdf.org) e coloque `fpdf.php` na pasta `fpdf/`.
-
-> O banco de dados SQLite já vem pré-configurado e populado. Não é necessário instalar MySQL nem rodar scripts SQL.
 
 ---
 
@@ -63,7 +75,7 @@ academia_sistema/
 ├── planos.php              # CRUD de Planos
 ├── matriculas.php          # CRUD de Matrículas
 ├── setup.php               # Instalador do FPDF
-├── start.sh                # Script de inicialização (terminal)
+├── start.sh                # Script de inicialização (Linux/macOS)
 ├── INICIAR_DUMBFIT.command # Inicialização por duplo clique (macOS)
 ├── database.sql            # Schema SQL exportado
 ├── config/
